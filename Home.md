@@ -14,6 +14,7 @@ El programa te pide la contraseña hasta que cumpla los dos requisitos que hemos
 ![](https://github.com/aigora/twQ103-masori-bank/blob/master/images/Captura1.PNG)
 
 Si el usuario y clave introducidos son iguales a alguno del fichero el programa abrirá el menú, en este hay diferentes opciones:
+
 ![](https://github.com/aigora/twQ103-masori-bank/blob/master/images/Usuario_Correcto.PNG)
 
 La primera es "Cuenta" en la que el cliente podrá ingresar dinero o bien consultar cuánto tiene, si añade este subirá y si realiza una transferencia disminuirá.
