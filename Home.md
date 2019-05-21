@@ -1,22 +1,20 @@
-![](https://raw.githubusercontent.com/aigora/twQ103-masori-bank/master/DiagramaMasori.png)# **MASORI BANK**
+# **MASORI BANK**
 Te traemos una aplicación para tu telefóno móvil que te permita acceder a tu cuenta bancaria y realizar diferentes operaciones como consultar su cuenta, buscar la ubicación de las diferentes oficinas y cajeros distribuidos por toda España o realizar trasferencias.
 
 ## **Uso del programa**
 Antes de nada para poder realizar cualquier operación dentro de nuestra aplicación debes estar registrado en la misma, una vez hecho cuando quieras volver a entrar ya tendrás tu cuenta creada y podrás iniciar sesión sin problema.
+
 Si le das a la opción de iniciar sesión cuando no hay ningún usuario registrado todavia:
-
-
-También hemos hecho que si no estás registrado y eliges la opción de inicio de sesión te recuerde que debes registrarte antes:
-
+![](https://github.com/aigora/twQ103-masori-bank/blob/master/images/Sin_usuarios%20(1).PNG)
 
 A la hora de registrarte si pones como nombre de usuario uno que ya ha sido elegido antes te avisa:
-
+![](https://github.com/aigora/twQ103-masori-bank/blob/master/images/Usuario_Registrado.PNG)
 
 El programa te pide la contraseña hasta que cumpla los dos requisitos que hemos puesto (que tenga más de 8 caracteres y como minimo una mayúscula)
-
+![](https://github.com/aigora/twQ103-masori-bank/blob/master/images/Captura1.PNG)
 
 Si el usuario y clave introducidos son iguales a alguno del fichero el programa abrirá el menú, en este hay diferentes opciones:
-
+![](https://github.com/aigora/twQ103-masori-bank/blob/master/images/Usuario_Correcto.PNG)
 
 La primera es "Cuenta" en la que el cliente podrá ingresar dinero o bien consultar cuánto tiene, si añade este subirá y si realiza una transferencia disminuirá.
 
@@ -29,6 +27,10 @@ Por último tiene la opción de salir del programa.
 En el caso de introducir una letra que no coincida con ninguna opción se notificará y se volverá a mostrar el menú para seleccionar otra diferente.
 
 
-## **Diagrama de flujo**
+## **Ficheros**
+Hemos creado un fichero llamado usuarios.txt, lo primero que lee es el nombre de usuario y despues de este la contraseña.
+![](https://github.com/aigora/twQ103-masori-bank/blob/master/images/Usuarios%20(1).PNG)
 
+## **Diagrama de flujo**
+![](https://raw.githubusercontent.com/aigora/twQ103-masori-bank/master/DiagramaMasori.png)
 
