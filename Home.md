@@ -28,3 +28,8 @@ Por último tiene la opción de salir del programa.
 
 En el caso de introducir una letra que no coincida con ninguna opción se notificará y se volverá a mostrar el menú para seleccionar otra diferente.
 
+
+## **Diagrama de flujo**
+
+
+
