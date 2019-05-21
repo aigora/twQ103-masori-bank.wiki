@@ -11,7 +11,7 @@ A la hora de registrarte si pones como nombre de usuario uno que ya ha sido eleg
 ![](https://github.com/aigora/twQ103-masori-bank/blob/master/images/Usuario_Registrado.PNG)
 
 El programa te pide la contraseña hasta que cumpla los dos requisitos que hemos puesto (que tenga más de 8 caracteres y como minimo una mayúscula)
-![](https://github.com/aigora/twQ103-masori-bank/blob/master/images/Captura1.PNG)
+![](https://github.com/aigora/twQ103-masori-bank/blob/master/images/errorContrase%C3%B1a.PNG)
 
 Si el usuario y clave introducidos son iguales a alguno del fichero el programa abrirá el menú, en este hay diferentes opciones:
 
